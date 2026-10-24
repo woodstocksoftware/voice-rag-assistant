@@ -7,6 +7,8 @@ A voice-powered AI assistant that answers questions from a knowledge base. Speak
 ![Claude](https://img.shields.io/badge/LLM-Claude-blueviolet)
 ![ElevenLabs](https://img.shields.io/badge/TTS-ElevenLabs-orange)
 
+Part of [Dark Agent Factory](https://darkagentfactory.ai), built by Desert's Edge Solutions.
+
 ## How It Works
 ```
 🎤 You speak
